@@ -4,7 +4,7 @@ title: About Me
 
 ## About Me
 
-I am a second-year CS PhD student at Drexel University, advised by [Colin
+I am a fourth-year CS PhD student at Drexel University, advised by [Colin
 Gordon](https://www.cs.drexel.edu/~csg63/). My research interests are broadly in
 Programming Languages. 
 
